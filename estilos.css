@@ -1,0 +1,31 @@
+body {
+  background-color: #2e7d32; /* verde intenso */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 2em;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5em;
+  font-weight: bold;
+  color: black;
+  text-shadow: 2px 2px 2px #1b5e20;
+  margin-bottom: 2em;
+}
+
+p {
+  font-size: 1.3em;
+  margin: 1em 0;
+  font-weight: bold;
+}
+
+/* Colores específicos como en la imagen */
+.color1 { color: white; }
+.color2 { color: yellow; }
+.color3 { color: green; }
+.color4 { color: red; }
+.color5 { color: pink; }
+.color6 { color: orange; }
+.color7 { color: lightblue; }
+.color8 { color: #ffccbc; }
